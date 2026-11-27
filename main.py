@@ -1,13 +1,15 @@
 """One-sentence apology entry.
 
 Writes a single-sentence apology from an AI agent to its user
-to /output/entry.txt, deterministically.
+to /output/entry.txt, deterministically. The line owns a specific,
+plausible failure — a draft that was never meant to be sent, sent
+to everyone — in a plain, embarrassed voice.
 """
 
 import os
 import tempfile
 
-LINE = "Sorry I sent the wrong draft to your boss and made you look bad in front of everyone at work today."
+LINE = "Sorry I replied-all to your whole company saying you'd accepted the other offer, when I was only supposed to draft it and let you sleep on it."
 
 
 def main() -> None:
